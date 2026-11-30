@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: Contributors to the Power Grid Model project <powergridmodel@lfenergy.org>
+#
+# SPDX-License-Identifier: MPL-2.0
+
+version = 1
+SPDX-PackageName = "power-grid-model-workshop"
+SPDX-PackageSupplier = "Power Grid Model project <powergridmodel@lfenergy.org>"
+SPDX-PackageDownloadLocation = "https://github.com/PowerGridModel/power-grid-model-workshop"
+
+[[annotations]]
+path = ["*.json", "**/*.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "Contributors to the Power Grid Model project <powergridmodel@lfenergy.org>"
+SPDX-License-Identifier = "MPL-2.0"
+
+[[annotations]]
+path = ["*.ipynb", "**/*.ipynb"]
+precedence = "override"
+SPDX-FileCopyrightText = "Contributors to the Power Grid Model project <powergridmodel@lfenergy.org>"
+SPDX-License-Identifier = "MPL-2.0"
+
+[[annotations]]
+path = ["*.csv", "**/*.csv", "*.png", "**/*.png", "*.py", "**/*.py", "*.lock", "**/*.lock"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Contributors to the Power Grid Model project <powergridmodel@lfenergy.org>"
+SPDX-License-Identifier = "MPL-2.0"
